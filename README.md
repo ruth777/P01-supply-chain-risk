@@ -1,4 +1,4 @@
-<img width="1919" height="529" alt="image" src="https://github.com/user-attachments/assets/4b6302ec-340f-4b7a-9227-fd568fba75ca" /># P01-supply-chain-risk
+
 Agentic AI investigation system integrating authorised logistics, supplier and external risk intelligence data for evidence-based supply chain risk assessments.
 # P01 — Autonomous Supply Chain Risk Investigation
 
